@@ -6434,6 +6434,71 @@
     "D",
     "C"
    ]
+  },
+  {
+   "collection": "tripods",
+   "group": "",
+   "id": "1005006399720717",
+   "brand": "FALCAM · Ulanzi",
+   "title": "פלטת שחרור מהיר Falcam F38 למצלמה",
+   "code": "F38",
+   "kind": "",
+   "fits": "ממשק Arca, לחצובה, גימבל ורצועת תרמיל",
+   "note": "מעבירים את המצלמה בין חצובה ליד בשנייה",
+   "price": 9.2,
+   "rating": 0,
+   "sold": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3rsMIMv",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S688fe5d1499145369cac80255397e3cfx.jpg",
+   "tid": "photosite",
+   "for": [
+    "M",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "collection": "lighting",
+   "group": "",
+   "id": "1005001657822748",
+   "brand": "Ulanzi",
+   "title": "פנס וידאו קטן Ulanzi VL49 RGB עם מגנט",
+   "code": "VL49",
+   "kind": "",
+   "fits": "טלפון ומצלמה, נעל או מגנט",
+   "note": "גוון מחם לקר וכל צבע, לצילום בבית בערב",
+   "price": 16.2,
+   "rating": 0,
+   "sold": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3k9oxDf",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb0a5fae6281d4e75817e1c603cc36516y.jpg",
+   "tid": "photosite",
+   "for": [
+    "P",
+    "M",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "collection": "phone",
+   "group": "",
+   "id": "1005007097190244",
+   "brand": "",
+   "title": "תפס טלפון ממתכת עם נעליים לאביזרים, מסתובב 360",
+   "code": "",
+   "kind": "",
+   "fits": "כל טלפון, בורג חצובה וממשק Arca",
+   "note": "לחבר פנס ומיקרופון לטלפון",
+   "price": 12.8,
+   "rating": 0,
+   "sold": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2y5PFOh",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc8c6cba48b63470a9009574983c705079.jpg",
+   "tid": "photosite",
+   "for": [
+    "P"
+   ]
   }
  ]
 }
