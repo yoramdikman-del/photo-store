@@ -6499,6 +6499,66 @@
    "for": [
     "P"
    ]
+  },
+  {
+   "collection": "batteries",
+   "group": "nikon",
+   "id": "1005005966094128",
+   "brand": "TaLaBat",
+   "title": "סוללה ומטען כפול",
+   "code": "EN-EL5",
+   "kind": "סוללה",
+   "fits": "Coolpix P530, P520, P510, P500, P100, P5000, P5100, P6000",
+   "note": "לקולפיקס הוותיקות של ניקון",
+   "price": 5.25,
+   "rating": 98.6,
+   "sold": 259,
+   "status": "pending"
+  },
+  {
+   "collection": "phone",
+   "group": "",
+   "id": "1005011994304897",
+   "brand": "FeiyuTech",
+   "title": "מייצב לטלפון עם מעקב אחרי פנים ומקל סלפי מובנה",
+   "code": "",
+   "kind": "",
+   "fits": "אייפון ואנדרואיד",
+   "note": "וידאו חלק בהליכה, בלי רעידות",
+   "price": 41.28,
+   "rating": 98.0,
+   "sold": 454,
+   "status": "pending"
+  },
+  {
+   "collection": "nature",
+   "group": "",
+   "id": "1005007533137022",
+   "brand": "JJC",
+   "title": "נרתיק מרופד לעדשת זום ארוכה",
+   "code": "",
+   "kind": "",
+   "fits": "Nikon 180-600, Sony 200-600, Canon RF 200-800",
+   "note": "שומר על עדשת הציפורים בתרמיל",
+   "price": 39.38,
+   "rating": 96.4,
+   "sold": 248,
+   "status": "pending"
+  },
+  {
+   "collection": "lighting",
+   "group": "",
+   "id": "1005005646856612",
+   "brand": "BTFOOR",
+   "title": "פנס לד קטן לנעל המצלמה, מאור חם עד קר",
+   "code": "",
+   "kind": "",
+   "fits": "נעל מצלמה",
+   "note": "",
+   "price": 7.95,
+   "rating": 95.5,
+   "sold": 877,
+   "status": "pending"
   }
  ]
 }
