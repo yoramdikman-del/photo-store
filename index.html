@@ -325,7 +325,7 @@ function imgFail(el){
   el.onerror = null; el.src = 'logo.png'; el.className = 'ph';
 }
 function card(p){
-  const price = p.price ? (p.variant ? 'כ-' : 'החל מ-') + Math.round(p.price) + '$' : '';
+  const price = p.price ? (p.variant ? 'כ־' : 'החל מ־') + '<bdi dir="ltr">' + Math.round(p.price) + '$</bdi>' : '';
   return `<article class="card">
     <a class="img pimg" href="${esc(p.link)}" target="_blank" rel="noopener sponsored" aria-label="לרכישה: ${esc(p.title)}" data-id="${esc(p.id)}" data-brand="${esc(p.brand)}" data-coll="${esc(p.collection)}" data-title="${esc(p.title)}">${p.img ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(p.img)}" alt="${esc(p.title)}" onerror="imgFail(this)">` : `<img class="ph" src="logo.png" alt="">`}${p.code ? `<span class="code-tag">${esc(p.code)}</span>` : ''}</a>
     <div class="body">
