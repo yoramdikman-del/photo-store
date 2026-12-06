@@ -6499,6 +6499,66 @@
    "for": [
     "P"
    ]
+  },
+  {
+   "collection": "filters",
+   "group": "",
+   "id": "1005006872792999",
+   "brand": "KnightX",
+   "title": "פילטר כוכב: הופך נקודות אור לכוכבים",
+   "code": "",
+   "kind": "פילטר",
+   "fits": "52, 55, 58, 67, 77 מ״מ",
+   "note": "לנרות, לאורות העיר ולקישוטים",
+   "price": 3.99,
+   "rating": 95.8,
+   "sold": 781,
+   "status": "pending"
+  },
+  {
+   "collection": "phone",
+   "group": "",
+   "id": "1005011994304897",
+   "brand": "FeiyuTech",
+   "title": "מייצב לטלפון עם מעקב אחרי פנים ומקל סלפי מובנה",
+   "code": "",
+   "kind": "מייצב",
+   "fits": "אייפון ואנדרואיד",
+   "note": "וידאו חלק בהליכה, בלי רעידות",
+   "price": 38.36,
+   "rating": 98.0,
+   "sold": 449,
+   "status": "pending"
+  },
+  {
+   "collection": "lighting",
+   "group": "",
+   "id": "1005005646856612",
+   "brand": "BTFOOR",
+   "title": "פנס לד קטן לנעל המצלמה, מאור חם עד קר",
+   "code": "",
+   "kind": "פנס לד",
+   "fits": "מצלמות עם נעל, וגם מצלמות אקשן",
+   "note": "מילוי אור בערב, בלי להוציא הרבה",
+   "price": 7.95,
+   "rating": 95.5,
+   "sold": 893,
+   "status": "pending"
+  },
+  {
+   "collection": "nature",
+   "group": "",
+   "id": "1005007533137022",
+   "brand": "JJC",
+   "title": "נרתיק מרופד לעדשת זום ארוכה",
+   "code": "",
+   "kind": "נרתיק",
+   "fits": "Nikon 180-600, Sony 200-600, Canon RF 200-800",
+   "note": "שומר על עדשת הציפורים בתרמיל",
+   "price": 38.37,
+   "rating": 96.7,
+   "sold": 244,
+   "status": "pending"
   }
  ]
 }
