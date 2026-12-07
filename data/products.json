@@ -5871,7 +5871,8 @@
     "A",
     "K",
     "R"
-   ]
+   ],
+   "tested": true
   },
   {
    "collection": "cleaning",
@@ -5897,7 +5898,8 @@
     "A",
     "K",
     "R"
-   ]
+   ],
+   "tested": true
   },
   {
    "collection": "cleaning",
