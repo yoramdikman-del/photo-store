@@ -3,6 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1451440355517882');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1451440355517882&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 <title>צילום בכל גיל – חנות ציוד צילום</title>
 <meta name="description" content="סוללות ומטענים למצלמות קנון, ניקון, סוני ופוג'יפילם מחנויות רשמיות באלי אקספרס, מסודרים לפי דגם מצלמה, בעברית.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -287,7 +302,7 @@ nav.cols button.news-tab[aria-current="page"]{background:var(--good);color:#fff;
     <p>המחירים ודמי המשלוח נקבעים על ידי המוכרים באלי אקספרס, ואינם קבועים. הם משתנים לפי המוכר, המבצעים, שיטת המשלוח והכמות. המחיר הקובע הוא המחיר שמופיע בדף המוצר בזמן הרכישה.</p>
     <p>הקנייה, המשלוח, האחריות וההחזרות הם מול המוכר ובכפוף לתנאי אלי אקספרס.</p>
     <p>הזמנה עד 75$ פטורה ממע"מ לפי הכללים היום.</p>
-    <p>האתר אוסף סטטיסטיקת שימוש אנונימית (Google Analytics), כדי לדעת אילו אוספים ומוצרים מעניינים את הגולשים.</p>
+    <p>האתר משתמש בכלי מדידה של Google (Analytics) ושל Meta (Pixel) כדי להבין אילו תכנים עוזרים לגולשים ולשפר את הפרסום. האתר לא אוסף שם, טלפון או פרטי תשלום. הקנייה עצמה מתבצעת באלי אקספרס, לפי מדיניות הפרטיות שלה.</p>
     <p class="copy">© <span id="year">2026</span> צילום בכל גיל. כל הזכויות שמורות. תמונות המוצרים ושמות המותגים שייכים לבעליהם.</p>
   </div>
 </footer>
@@ -311,7 +326,7 @@ function trackView(title){
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('a.buy, a.pimg');
-  if (b) { track('click_buy', {item_id: b.dataset.id, item_brand: b.dataset.brand, item_category: b.dataset.coll, item_name: b.dataset.title, section: (location.hash || '#home').slice(1), via: b.classList.contains('pimg') ? 'image' : 'button'}); return; }
+  if (b) { track('click_buy', {item_id: b.dataset.id, item_brand: b.dataset.brand, item_category: b.dataset.coll, item_name: b.dataset.title, section: (location.hash || '#home').slice(1), via: b.classList.contains('pimg') ? 'image' : 'button'}); try { if (window.fbq) fbq('track', 'InitiateCheckout', {content_category: 'photo', content_name: (b.dataset.title || b.textContent.trim()).slice(0, 100), content_ids: [b.dataset.id || ''], content_type: 'product'}); } catch (e) {} return; }
   const a = e.target.closest('a[href]');
   if (a && /facebook\.com|instagram\.com|chat\.whatsapp\.com/.test(a.href)) track('click_social', {network: a.hostname, place: a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : 'page'});
 });
