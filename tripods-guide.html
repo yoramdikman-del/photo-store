@@ -323,8 +323,8 @@ nav.cols button.news-tab[aria-current="page"]{background:var(--good);color:#fff;
   <div class="wa-box"><div class="ic">💬</div><div><b>רוצים את המדריך הבא ראשונים?</b><span>בקהילת הווצאפ "צילום בכל גיל" משתפים טיפים, מדריכים חדשים והמלצות ציוד – בלי ספאם. הצטרפות בלחיצה, והבקשה מאושרת אישית.</span></div><a href="https://chat.whatsapp.com/LlntXSR4SJL8tLl1S3lF6t" target="_blank" rel="noopener">להצטרפות לקהילה</a></div>
   <section class="lp-sec" id="gear">
     <h2>החצובות בחנות, לפי שימוש</h2>
-    <p class="lead">כל המוצרים כאן מתוך קטלוג החנות: חנויות רשמיות או מוכרים מתמחים, עם דירוג גבוה. הדירוג ומספר המכירות לקוחים מאלי אקספרס ומתעדכנים כל שבוע.</p>
-    <p class="disclose">קישורי שותפים: על הזמן שאני משקיע בבדיקה, בחיפוש ובמיון, אלי אקספרס משלמת לי עמלה קטנה כשקונים דרך הקישורים. המחיר שלכם לא משתנה.</p>
+    <p class="lead">כל המוצרים כאן מתוך קטלוג החנות: חנויות רשמיות או מוכרים מתמחים, עם דירוג גבוה. הדירוג ומספר המכירות לקוחים מאתר הקניות ומתעדכנים כל שבוע.</p>
+    <p class="disclose">קישורי שותפים: על הזמן שאני משקיע בבדיקה, בחיפוש ובמיון, אני מקבל עמלה קטנה מאתר הקניות כשקונים דרך הקישורים. המחיר שלכם לא משתנה.</p>
     <div id="gear-list"><p class="empty">טוען…</p></div>
   </section>
 
@@ -342,9 +342,9 @@ nav.cols button.news-tab[aria-current="page"]{background:var(--good);color:#fff;
 </main>
 <footer>
   <div class="wrap">
-    <p><b>קישורי שותפים:</b> על הזמן שאני משקיע בבדיקה, בחיפוש ובמיון המוצרים, אלי אקספרס משלמת לי עמלה קטנה כשאתם קונים דרך הקישורים באתר. המחיר שלכם לא משתנה.</p>
-    <p>המחירים ודמי המשלוח נקבעים על ידי המוכרים באלי אקספרס ומשתנים. המחיר הקובע הוא המחיר בדף המוצר בזמן הרכישה.</p>
-        <p>האתר משתמש בכלי מדידה של Google (Analytics) ושל Meta (Pixel) כדי להבין אילו תכנים עוזרים לגולשים ולשפר את הפרסום. האתר לא אוסף שם, טלפון או פרטי תשלום. הקנייה עצמה מתבצעת באלי אקספרס, לפי מדיניות הפרטיות שלה.</p>
+    <p><b>קישורי שותפים:</b> על הזמן שאני משקיע בבדיקה, בחיפוש ובמיון המוצרים, אני מקבל עמלה קטנה מאתר הקניות כשאתם קונים דרך הקישורים באתר. המחיר שלכם לא משתנה.</p>
+    <p>המחירים ודמי המשלוח נקבעים על ידי המוכרים באתר הקניות ומשתנים. המחיר הקובע הוא המחיר בדף המוצר בזמן הרכישה.</p>
+        <p>האתר משתמש בכלי מדידה של Google (Analytics) ושל Meta (Pixel) כדי להבין אילו תכנים עוזרים לגולשים ולשפר את הפרסום. האתר לא אוסף שם, טלפון או פרטי תשלום. הקנייה עצמה מתבצעת באתר הקניות החיצוני, לפי מדיניות הפרטיות שלו.</p>
         <p class="copy">© <span id="year">2026</span> צילום בכל גיל. כל הזכויות שמורות. תמונות המוצרים ושמות המותגים שייכים לבעליהם.</p>
   </div>
 </footer>
@@ -368,7 +368,7 @@ function card(p){
     <div class="body">${p.kind ? `<span class="kind">${esc(p.kind)}</span>` : ''}<h3 class="title">${p.brand ? `<span class="b">${esc(p.brand)}</span> – ` : ''}${esc(p.title)}</h3>
     <div class="meta">${p.rating ? `<span class="rate">${p.rating}% חיובי</span>` : ''}${p.sold ? `<span>${Number(p.sold).toLocaleString('he-IL')} נמכרו</span>` : ''}<span>${price}</span></div>
     ${p.note ? `<span class="note">${esc(p.note)}</span>` : ''}
-    <a class="buy" data-id="${esc(p.id)}" data-brand="${esc(p.brand||'')}" data-coll="${esc(p.collection||'')}" data-title="${esc(p.title)}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">לרכישה באלי אקספרס ←</a></div></article>`;
+    <a class="buy" data-id="${esc(p.id)}" data-brand="${esc(p.brand||'')}" data-coll="${esc(p.collection||'')}" data-title="${esc(p.title)}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">לרכישה באתר המוכר ←</a></div></article>`;
 }
 fetch('data/products.json', {cache:'no-cache'}).then(r => r.json()).catch(() => fetch('https://myripo.com/photo-store/data/products.json').then(r => r.json())).then(db => {
   const by = {}; db.products.filter(p => p.status !== 'missing' && p.status !== 'pending').forEach(p => by[p.id] = p);
