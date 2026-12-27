@@ -19,6 +19,7 @@
     try {
       if (/aliexpress|amzn\.to|amazon\./i.test(a.href)) {
         gtag('event', 'click_buy', {
+          store: 'photo',
           item_id: a.dataset.id || '',
           item_brand: a.dataset.brand || '',
           item_category: a.dataset.coll || '',
